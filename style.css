@@ -1,0 +1,81 @@
+body{   
+    font-family: Arial, Times New Roman, Sans-serif;    
+    height: auto;          
+    background-color: rgb(15, 15, 18);
+    color: rgb(255, 255, 255);
+}
+
+h1{
+    margin-top: 20px;
+    margin-bottom: 5px;
+    color: rgb(27, 27, 214);    
+    text-align: center;
+}
+
+li{
+    margin-top: 3px;
+    margin-bottom: 3px;
+}
+
+ul{
+    margin-top: 50px;
+    margin-bottom: 20px;    
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 8px 12px;
+    text-align: center;
+    text-decoration: none;
+    font-family: Arial;
+    list-style: none;   
+    background-color: rgb(68, 68, 109);
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+a{
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 2px 6px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+    background-color: rgba(28, 28, 146, 0.6);
+    margin-top: 4px;
+    margin-bottom: 4px;
+
+}
+
+h2{
+    margin-top: 45px;
+    margin-bottom: 15px;
+    color: rgb(27, 27, 214);
+}
+
+h3{
+    margin-top: 40px;
+    margin-bottom: 0px;
+    
+}
+
+p{
+    margin-top: 0px;
+    margin-bottom: 20px;    
+}
+
+
+.container{
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: rgba(28, 28, 34, 0.75);
+    padding: 30px;         
+    margin: 0 auto;
+    border-radius: 5px;   
+    box-shadow: 0 0 60px 20px rgba(28, 28, 34, 0.6);
+}
