@@ -1,5 +1,5 @@
 body{   
-    font-family: Arial, Times New Roman, Sans-serif;    
+    font-family: 'segoe ui', 'Roboto', Arial, Times New Roman, Sans-serif;    
     height: auto;          
     background-color: rgb(15, 15, 18);
     color: rgb(255, 255, 255);
@@ -25,7 +25,6 @@ ul{
     padding: 8px 12px;
     text-align: center;
     text-decoration: none;
-    font-family: Arial;
     list-style: none;   
     background-color: rgb(68, 68, 109);
     border-radius: 6px;
@@ -60,8 +59,7 @@ h2{
 
 h3{
     margin-top: 40px;
-    margin-bottom: 0px;
-    
+    margin-bottom: 0px;        
 }
 
 p{
